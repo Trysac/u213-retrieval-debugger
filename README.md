@@ -1,6 +1,5 @@
 # trysac-retrieval-debugger
 
-[![Python versions](https://img.shields.io/pypi/pyversions/trysac-retrieval-debugger)](https://pypi.org/project/trysac-retrieval-debugger/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Explain why one document was or was not retrieved for a query. For a single
