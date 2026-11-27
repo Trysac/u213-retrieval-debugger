@@ -1,6 +1,5 @@
 # trysac-retrieval-debugger
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-retrieval-debugger)](https://pypi.org/project/trysac-retrieval-debugger/)
 [![Python versions](https://img.shields.io/pypi/pyversions/trysac-retrieval-debugger)](https://pypi.org/project/trysac-retrieval-debugger/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
@@ -12,8 +11,10 @@ uses fixed reason codes.
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-retrieval-debugger
+pip install "git+https://github.com/Trysac/u213-retrieval-debugger"
 ```
 
 The import name is `retrieval_debugger`. Python >= 3.10 is required. The
